@@ -1,4 +1,25 @@
-# Structuring Sass projects with partials
+# stylesheets
+
+![7-1 Sass starter with @use and @forward](stylesheets-preview.png)
+
+A ready-to-copy 7-1 Sass starter.
+
+Seven folders (abstracts, base, components, layout, pages, themes, vendors) and one `main.scss`, wired together with modern `@use` and `@forward` instead of the deprecated `@import`. Works with current Dart Sass and won't break when `@import` is removed.
+
+## Quick start
+
+1. Copy the folders and `main.scss` into a `stylesheets` folder in your project.
+2. Compile `main.scss`:
+   ```
+   sass stylesheets/main.scss css/style.css --watch
+   ```
+3. Start writing styles in the partials.
+
+Free and open source under the [MIT License](LICENSE).
+
+---
+
+## Structuring Sass projects with partials
 
 - This divides 2 parts.
 - first approach is for small projects such as a single web page, landing page etc...

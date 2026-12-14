@@ -1,6 +1,6 @@
 # stylesheets
 
-![7-1 Sass starter with @use and @forward](stylesheets-preview.png)
+![7-1 Sass starter with @use and @forward](stylesheets-cover.png)
 
 A ready-to-copy 7-1 Sass starter.
 
